@@ -9,7 +9,7 @@ router.get('/sync-demo', restaurantsController.getRestaurantsSync);
 router.get('/popular', restaurantsController.getPopularRestaurants);
 
 router.post('/', restaurantsController.createRestaurant);
-router.get('/:id(\\d+)', restaurantsController.getRestaurant)
+router.get('/:id', restaurantsController.getRestaurant);
 router.post('/reset-demo', restaurantsController.resetDemoData);
 
 module.exports = router;
