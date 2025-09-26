@@ -16,6 +16,11 @@ function createApp() {
     res.json({ status: 'ok' });
   });
 
+   app.get('/', (req, res) => {
+    res.send('PWD Week4 API is running 🚀. See /health or /api/restaurants');
+  });
+
+
   app.use('/api/restaurants', restaurantsRouter);
 
   app.use(notFound);
